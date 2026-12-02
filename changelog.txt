@@ -1,12 +1,18 @@
-Changes since 2.2.14-wow120105..
+Changes since 2.2.15-wow120107..
 
-* ec951e1 2026-11-01 14:26:33 -0800 -  (HEAD -> main, tag: 2.2.14-wow120105, origin/main, origin/HEAD) Merge branch 'dev' into main <opussf>
-*   26a3a4c 2026-11-01 14:26:10 -0800 -  (origin/dev, dev) Merge branch 'NewEmotes-Time' into dev <opussf>
+* aa561fe 2026-12-01 17:39:14 -0800 -  (HEAD -> main, tag: 2.2.15-wow120107, origin/main, origin/HEAD) Merge branch 'dev' into main <opussf>
+*   38ce408 2026-12-01 17:33:32 -0800 -  (dev, NewPets, NewEmotes-Time, NewEmotes-Locations, NewEmotes) Merge branch 'NewEmotes-Locations' into dev <opussf>
 |\  
-| * 0d6902b 2026-11-01 14:22:34 -0800 -  (origin/NewEmotes-Time, NewEmotes-Time) Movember, caregiver, and lung cancer aweness. <opussf>
-| * eac40c1 2026-10-28 22:11:39 -0700 -  Quotes <opussf>
-| * afd8183 2026-10-27 16:21:19 -0700 -  October emotes <opussf>
-* | b97aa6b 2026-10-27 14:11:43 -0700 -  Merge branch 'NewEmotes-Time' into dev <opussf>
-|/  
-* fe88f6f 2026-10-27 12:47:44 -0700 -  Time events <opussf>
-* 44aa663 2026-10-26 23:39:40 -0700 -  Time based emotes, mostly month based events. <opussf>
+| *   16cece0 2026-12-01 17:33:04 -0800 -  (morris/NewEmotes-Locations) Merge branch 'dev' into NewEmotes-Locations <opussf>
+| |\  
+| |/  
+|/|   
+* | f3eeee5 2026-12-01 17:30:50 -0800 -  (origin/dev, origin/NewPets, origin/NewEmotes-Time, origin/NewEmotes) Merge branch 'main' into dev <opussf>
+* | 40dcf98 2026-11-25 13:49:13 -0800 -  Merge branch 'NewPets' into dev <opussf>
+* | 0f2c6b8 2026-11-25 13:48:44 -0800 -  Eyestalker personality <opussf>
+ /  
+* fa5a885 2026-11-01 23:16:05 -0800 -  (origin/NewEmotes-Locations) Merge branch 'dev' into NewEmotes-Locations <opussf>
+* b271c2e 2026-04-21 15:55:50 -0700 -  Some new Locations <opussf>
+* 9280f3c 2026-03-17 15:16:54 -0700 -  Merge branch 'dev' into NewEmotes-Locations <opussf>
+* 069874c 2026-03-17 13:55:55 -0700 -  Merge branch 'dev' into NewEmotes-Locations <opussf>
+* ad06dea 2026-03-13 13:51:39 -0700 -  New emotes <opussf>
